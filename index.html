@@ -501,7 +501,7 @@
           <div class="dl-icon">🤖</div>
           <div class="dl-text-group">
             <div class="dl-text-main">Android 官方源</div>
-            <div id="android-official-sub" class="dl-text-sub">v1.7.3 · 官方安装包</div>
+            <div id="android-official-sub" class="dl-text-sub">v1.5.5 · 官方安装包</div>
           </div>
         </div>
         <div class="dl-action">下载</div>
@@ -535,7 +535,7 @@
           <div class="bento-content">
             <div class="icon-wrapper c-blue">✨</div>
             <h3 class="bento-title">极速记账魔法</h3>
-            <p class="bento-desc">支持 Siri 免触控语音与一句话记账。接入 AI 大模型（填入你自己的 API Key 即可启用）后，极度口语化的复杂长句也能智能拆分成多笔账单，让记账如同与私人管家聊天般自然顺畅。</p>
+            <p class="bento-desc">支持 Siri 免触控语音与一句话记账，自动识别金额与分类，让记账如同与私人管家聊天般自然顺畅。</p>
             <div class="video-tip-line">
               <span class="video-icon-inline" aria-hidden="true"></span>
               <strong>观看视频：</strong>
@@ -560,7 +560,7 @@
           <div class="bento-content">
             <div class="icon-wrapper c-purple">📊</div>
             <h3 class="bento-title">多维洞察看板</h3>
-            <p class="bento-desc">日记、记账、资产“三模”无缝滑动的首页看板，融合 AI 智能复盘诊断。支持多币种自动折算与净资产实时追踪。</p>
+            <p class="bento-desc">日记、记账、资产“三模”无缝滑动的首页看板。支持多币种自动折算与净资产实时追踪。</p>
           </div>
           <div class="bento-img-wrap">
             <img class="mockup-img" src="./images/kb.webp" alt="多维洞察看板界面" loading="lazy">
@@ -624,10 +624,9 @@
     <section class="faq-section">
       <h2 class="section-title">常见问题</h2>
       <div class="faq-list">
-        <details><summary>真的完全免费吗？</summary><p>是的。没有广告、没有会员、没有内购，所有功能都可以直接使用。AI 功能需要填入你自己在 AI 服务商申请的 API Key，相关费用（不少服务商有免费额度）由你和服务商结算，我们不收取任何费用。</p></details>
+        <details><summary>真的完全免费吗？</summary><p>是的。没有广告、没有会员、没有内购，所有功能都可以直接使用，我们不收取任何费用。</p></details>
         <details><summary>我的数据存在哪里？</summary><p>只保存在你的手机上，不经过我们的服务器。你可以备份到自己的 iCloud、WebDAV（如坚果云）、Google Drive、OneDrive 或百度网盘，备份文件也只在你自己的网盘里。</p></details>
         <details><summary>换手机或者多台设备怎么用？</summary><p>在「我的 → 数据备份与恢复」备份到网盘，新设备连接同一个网盘恢复即可。打开「多端实时同步」后，多台设备之间大约 1 分钟自动同步一次。</p></details>
-        <details><summary>不填 AI Key 能记账吗？</summary><p>能。一句话记账、Siri 记账都可以直接用。在「我的 → AI 引擎」填入 API Key（支持 DeepSeek、Kimi、通义千问、智谱、Gemini 等）后，复杂长句的识别和拆分更准确，还能生成 AI 总结信和年度报告。</p></details>
         <details><summary>可以和家人一起记账吗？</summary><p>可以。「家庭共享账本」最多 3 人，大家用同一个专用坚果云账号同步，各自记的支出和收入都会出现在共享账本里。</p></details>
         <details><summary>安卓下载后是 .zip 文件怎么办？</summary><p>部分浏览器会把安装包保存成 .zip，把文件名末尾的 .zip 删掉（变成 .apk）再点开即可安装。</p></details>
         <details><summary>支持哪些设备？</summary><p>iPhone、iPad 和安卓手机。界面支持简体中文、繁體中文、English 和日本語。</p></details>
@@ -647,9 +646,6 @@
       </div>
       <div class="footer-links"><a href="/privacy-policy.html?lang=zh">隐私政策</a><span>·</span><a href="/user-agreement.html?lang=zh">用户协议</a></div>
       <p>© <span id="dynamic-year"></span> 鸡毛蒜皮 App. All rights reserved.</p>
-      <p style="margin-top: 8px; font-size: 13px;">
-        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">粤ICP备2026172615号-2</a>
-      </p>
     </footer>
   </div>
   <div id="dl-tip" class="dl-tip" role="status" aria-live="polite"></div>
@@ -667,7 +663,7 @@
     if (m && sw && !sw.contains(e.target)) m.classList.remove('open');
   });
 
-    var CURRENT_PAGE_BUILD = '20261029_6';
+    var CURRENT_PAGE_BUILD = '20261209_1';
     var appConfig = {
       version: 'v1.5.5',
       androidGiteeUrl: 'https://gitee.com/jmsp8/jmsp/releases/download/v1.5.5/app-release.apk',

@@ -496,7 +496,7 @@
           <div class="bento-content">
             <div class="icon-wrapper c-blue">✨</div>
             <h3 class="bento-title">爆速記帳マジック</h3>
-            <p class="bento-desc">Siri での音声入力や一文だけの記帳に対応。AI モデルを接続すれば（ご自身の API キーを入力するだけ）、くだけた長い文章も複数の支出に自動で分けて記録。執事とおしゃべりするような自然さで家計簿をつけられます。</p>
+            <p class="bento-desc">Siri での音声入力や一文だけの記帳に対応。金額とカテゴリを自動で認識し、執事とおしゃべりするような自然さで家計簿をつけられます。</p>
             <div class="video-tip-line">
               <span class="video-icon-inline" aria-hidden="true"></span>
               <strong>動画を見る：</strong>
@@ -521,7 +521,7 @@
           <div class="bento-content">
             <div class="icon-wrapper c-purple">📊</div>
             <h3 class="bento-title">インサイトダッシュボード</h3>
-            <p class="bento-desc">日記・家計簿・資産の 3 モードをスワイプで切り替えられるホームダッシュボード。AI による振り返り分析も搭載。複数通貨の自動換算と純資産のリアルタイム把握に対応。</p>
+            <p class="bento-desc">日記・家計簿・資産の 3 モードをスワイプで切り替えられるホームダッシュボード。複数通貨の自動換算と純資産のリアルタイム把握に対応。</p>
           </div>
           <div class="bento-img-wrap">
             <img class="mockup-img" src="./images/en/kb.webp" alt="ダッシュボードの画面" loading="lazy">
@@ -585,10 +585,9 @@
     <section class="faq-section">
       <h2 class="section-title">よくある質問</h2>
       <div class="faq-list">
-        <details><summary>本当に完全無料ですか？</summary><p>はい。広告・サブスク・アプリ内課金は一切なく、すべての機能をそのまま使えます。AI 機能にはご自身で AI サービスから取得した API キーが必要で、その費用（無料枠のあるサービスも多数）はご利用者とサービス提供元の間で精算されます。私たちが料金をいただくことはありません。</p></details>
+        <details><summary>本当に完全無料ですか？</summary><p>はい。広告・サブスク・アプリ内課金は一切なく、すべての機能をそのまま使えます。私たちが料金をいただくことはありません。</p></details>
         <details><summary>データはどこに保存されますか？</summary><p>スマホ本体だけに保存され、私たちのサーバーを通ることはありません。ご自身の iCloud・WebDAV・Google Drive・OneDrive・百度網盤にバックアップでき、バックアップもご自身のクラウドにだけ保存されます。</p></details>
         <details><summary>機種変更や複数端末ではどう使いますか？</summary><p>「マイページ → バックアップと復元」でクラウドにバックアップし、新しい端末で同じクラウドに接続して復元します。「リアルタイム同期」をオンにすると、端末どうしが約 1 分ごとに自動で同期します。</p></details>
-        <details><summary>AI キーがなくても記帳できますか？</summary><p>できます。ひとこと記帳も Siri での記帳もそのまま使えます。「マイページ → AI エンジン」で API キー（DeepSeek・Kimi・通義千問・智譜・Gemini など）を入力すると、長く複雑な文章もより正確に読み取れ、AI のまとめレターや年間レポートも作成できます。</p></details>
         <details><summary>家族と一緒に記帳できますか？</summary><p>できます。「家族の共有帳簿」は最大 3 人まで。全員が同じ専用の堅果雲（Nutstore）WebDAV アカウントで同期し、それぞれが記録した支出と収入が共有帳簿に表示されます。</p></details>
         <details><summary>Android でダウンロードしたら .zip になりました</summary><p>一部のブラウザはインストーラーを .zip として保存します。ファイル名末尾の .zip を削除して（.apk にして）から開くとインストールできます。</p></details>
         <details><summary>対応している端末は？</summary><p>iPhone・iPad・Android スマートフォンに対応。表示言語は簡体字中国語・繁体字中国語・英語・日本語から選べます。</p></details>
@@ -625,7 +624,7 @@
     if (m && sw && !sw.contains(e.target)) m.classList.remove('open');
   });
 
-    var CURRENT_PAGE_BUILD = '20261029_6';
+    var CURRENT_PAGE_BUILD = '20261209_1';
     var appConfig = {
       version: 'v1.5.5',
       androidGiteeUrl: 'https://gitee.com/jmsp8/jmsp/releases/download/v1.5.5/app-release.apk',
